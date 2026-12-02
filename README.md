@@ -138,7 +138,7 @@ Optional browser tests (need Node.js and Playwright): start the server one level
 
 ---
 
-## Research summary (snapshot 25 Nov 2026; first researched 17 Nov)
+## Research summary (snapshot 2 Dec 2026; first researched 17 Nov)
 
 **Confirmed for Christmas Day 2026 (official sources):**
 

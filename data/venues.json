@@ -3,7 +3,7 @@
   "meta": {
     "title": "Christmas Day 2026 dining — Windsor, Maidenhead & Paddington",
     "targetDate": "2026-12-25",
-    "researchedAt": "2026-11-25T16:10:00Z",
+    "researchedAt": "2026-12-02T16:05:00Z",
     "researchNote": "Researched snapshot only. Facts were read from official venue web pages and official menus on the date shown. Prices, menus, sittings and availability can change. Reconfirm everything directly with the venue before booking. No table availability has been checked for any venue.",
     "currency": "GBP",
     "areas": {
@@ -13,7 +13,7 @@
     }
   },
   "travel": {
-    "lastChecked": "2026-11-25",
+    "lastChecked": "2026-12-02",
     "items": [
       {
         "id": "rail-closed-25-26",
@@ -23,7 +23,7 @@
         "source": {
           "url": "https://www.nationalrail.co.uk/engineering-works/major-engineering-work-london-paddington-20261226/",
           "title": "National Rail — Major engineering work London Paddington (26 Dec 2026 – 3 Jan 2027)",
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       },
       {
@@ -34,7 +34,7 @@
         "source": {
           "url": "https://www.nationalrail.co.uk/engineering-works/major-engineering-work-london-paddington-20261226/",
           "title": "National Rail — Major engineering work London Paddington (26 Dec 2026 – 3 Jan 2027)",
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       },
       {
@@ -45,7 +45,7 @@
         "source": {
           "url": "https://tfl.gov.uk/travel-information/christmas-and-new-year",
           "title": "TfL — Christmas and New Year travel (official page; not readable during research)",
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       },
       {
@@ -56,7 +56,7 @@
         "source": {
           "url": "https://www.smithsbarandgrill.co.uk/christmas-day",
           "title": "Smith's Bar & Grill — Christmas Day 2026",
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       }
     ],
@@ -117,7 +117,8 @@
         "otherPrices": [],
         "includes": [
           "Three courses",
-          "A glass of Champagne (adults)"
+          "A glass of Champagne (adults)",
+          "Complimentary Christmas crackers"
         ],
         "supplements": null,
         "serviceCharge": {
@@ -161,12 +162,13 @@
             "Card details may be requested",
             "Step-free access",
             "Menu",
-            "Contact details"
+            "Contact details",
+            "Complimentary Christmas crackers"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Child age band not stated.",
         "Transport on the day: no trains (official National Rail notice) — car/taxi only."
@@ -273,7 +275,7 @@
             "Inclusions",
             "OpenTable booking link"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         },
         {
           "url": "https://www.royallancaster.com/christmas/",
@@ -282,10 +284,10 @@
             "Address and phone",
             "Christmas Day brunch at Park Restaurant advertised"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "The linked menu PDF file is named \"2025\"; the 2026 page says the format follows previous years. Ask for the 2026 menu.",
         "Walking time from Paddington station not verified — use the directions link."
@@ -390,10 +392,10 @@
             "OpenTable link",
             "2026 festive menu PDF"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "The page does not explicitly say \"2026\" next to the Christmas Day price, but it links a festive menu uploaded in November 2026 and the season runs to 3 January."
       ]
@@ -489,10 +491,10 @@
             "£20pp non-refundable deposit",
             "Address and phone"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Sitting times and service charge not published.",
         "Non-resident booking not explicitly stated."
@@ -590,7 +592,7 @@
             "Links 2026 menu PDF",
             "Address (page data)"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         },
         {
           "url": "https://www.nicholsonspubs.co.uk/content/dam/nicholsons/pdf/christmas/nichs-christmas-day-menu-2026-pb3.pdf",
@@ -602,10 +604,10 @@
             "Coffee & mince pie included",
             "Dietary labels"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "The menu PDF is a chain template (price band \"pb3\") linked from this pub's page; confirm the price with the pub.",
         "No phone number captured from the official page."
@@ -670,8 +672,8 @@
       },
       "terms": {
         "deposit": "£10 per person deposit for Christmas Day, whatever the party size.",
-        "paymentDeadline": "Full payment and pre-order required by 1 December.",
-        "preorder": "Pre-order required by 1 December.",
+        "paymentDeadline": null,
+        "preorder": null,
         "cancellation": "Cancel up to 14 days before for a full deposit refund, or transfer the deposit to another date (subject to availability)."
       },
       "dietary": null,
@@ -694,24 +696,23 @@
             "Booking link",
             "Address (page data)"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         },
         {
           "url": "https://www.harvester.co.uk/restaurants/southeast/thewindsorladwindsor/christmasdeposits",
           "title": "Christmas Deposit Policy — The Windsor Lad (official)",
           "supports": [
             "£10pp Christmas Day deposit",
-            "Full payment & pre-order by 1 Dec",
             "Cancellation terms"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Price not captured.",
         "The deposit page says \"1st December\" without a year; it is the current Christmas policy page.",
-        "Deadline (as of 2026-11-25): full payment and pre-order are due by 1 December — within the next 14 days."
+        "Deadline (as of 2026-12-02): until late November the deposit page said full payment and pre-order were due by 1 December; that wording has since been removed. Ask the pub whether late bookings are still accepted and when payment is due."
       ]
     },
     {
@@ -804,7 +805,7 @@
             "Christmas Day hours 12pm–3pm, lunch prebooked only, walk-in drinks",
             "Address and contacts"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         },
         {
           "url": "https://thegreeneoak.co.uk/menus/tgo-xmas-day-menu-26.pdf",
@@ -814,10 +815,10 @@
             "Pre-orders by 2 Nov 2026",
             "Dietary labels"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Pre-order deadline (2 Nov 2026) passed before research date.",
         "Rural location: not reachable on foot from central Windsor in practice; check the route.",
@@ -907,10 +908,10 @@
             "Non-resident note for Boxing Day brunch",
             "Phone and email"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Located in Surrey, outside Windsor town — included for its Windsor Great Park location.",
         "Price and menu unknown."
@@ -1014,10 +1015,10 @@
             "12.5% discretionary service",
             "Address, phone, email"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Rural location southwest of Maidenhead."
       ]
@@ -1110,14 +1111,14 @@
             "Menus",
             "Address and phone (page data)"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Conflicting final-payment dates in the venue's terms.",
         "Child price not shown.",
-        "Deadline (as of 2026-11-25): the terms say payment in full by 1 December 2026 (within the next 14 days), although another clause gives 11 December. Assume 1 December unless the pub confirms otherwise. Deposits become non-refundable from 11 December."
+        "Deadline (as of 2026-12-02): the 1 December 2026 full-payment date in the terms has passed (another clause gives 11 December). Deposits become non-refundable and menu choices/final payment are due by 11 December; no online bookings after 18 December."
       ]
     },
     {
@@ -1208,7 +1209,7 @@
             "Children's Christmas Day menu exists",
             "2026 menu PDF links"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         },
         {
           "url": "https://www.coppaclub.co.uk/terms-and-conditions",
@@ -1220,7 +1221,7 @@
             "12.5% service charge",
             "Book via website"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         },
         {
           "url": "https://www.coppaclub.co.uk/maidenhead",
@@ -1229,14 +1230,14 @@
             "Address",
             "Phone and email"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Group-wide Christmas pages note \"prices and availability may vary by location\"; the £100 price appears on the Maidenhead page.",
         "Menu PDF could not be opened during research.",
-        "Deadline (as of 2026-11-25): full payment is due 14 days before the booking (11 December for a 25 December lunch) and the pre-order 7 days before (18 December)."
+        "Deadline (as of 2026-12-02): full payment is due 14 days before the booking (11 December for a 25 December lunch) and the pre-order 7 days before (18 December)."
       ]
     },
     {
@@ -1320,13 +1321,13 @@
           "supports": [
             "Existence of a Christmas Day lunch page"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Not verified from the official page.",
-        "Official page still unreadable on 2026-11-25 (site blocks automated access)."
+        "Official page still unreadable on 2026-12-02 (site blocks automated access)."
       ]
     },
     {
@@ -1417,7 +1418,7 @@
             "Booking link",
             "Address and phone (page data)"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         },
         {
           "url": "https://www.heritagepubs.co.uk/pubs/royal-windsor/occasion/christmas",
@@ -1425,10 +1426,10 @@
           "supports": [
             "Christmas 2026 season page"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
         "Adult and child prices are in menu files hosted on a third-party domain that could not be opened; ask the pub or check the menu link.",
         "Times not published."
@@ -1515,10 +1516,10 @@
           "supports": [
             "Christmas booking and menu links"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": []
     },
     {
@@ -1617,7 +1618,7 @@
             "Dishes",
             "Dietary labels"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         },
         {
           "url": "https://www.watermans-eton.com/wp-content/uploads/2026/10/Christmas-Order-Form26.jpg",
@@ -1627,14 +1628,15 @@
             "Christmas Day payment in full by 11 December",
             "Dishes marked \"25th only\""
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": [
-        "Deadline (as of 2026-11-25): payment in full for Christmas Day by 11 December (2026 order form).",
         "Confirmed via the operator's sister-pub site; the Fox & Castle's own site was not readable from this environment.",
-        "Child price not published."
+        "Child price not published.",
+        "The listing page on the Waterman's Arms site refused automated access on 2026-12-02; the linked 2026 menu and order-form images were re-read and are unchanged.",
+        "Deadline (as of 2026-12-02): payment in full for Christmas Day by 11 December (2026 order form) — within the next 14 days."
       ]
     },
     {
@@ -1724,7 +1726,9 @@
         }
       ],
       "lastChecked": "2026-11-25",
-      "caveats": []
+      "caveats": [
+        "Official page unreadable on 2026-12-02 (site refused automated access); details are from 25 November."
+      ]
     },
     {
       "id": "lead-cliveden-house",
@@ -1809,10 +1813,10 @@
             "Dining-only FAQ",
             "Contact details"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": []
     },
     {
@@ -1896,10 +1900,10 @@
           "supports": [
             "Christmas menu sample from 1 Dec"
           ],
-          "checked": "2026-11-25"
+          "checked": "2026-12-02"
         }
       ],
-      "lastChecked": "2026-11-25",
+      "lastChecked": "2026-12-02",
       "caveats": []
     },
     {
